@@ -1,7 +1,7 @@
 const routes = [
     {
         id: 1,
-        name: "Route A",
+        name: "Johannesburg to Diepkloof via Fordsburg",
         from: "Johannesburg CBD",
         to: "Diepkloof",
         fare: 18,
@@ -15,32 +15,32 @@ const routes = [
     },
     {
         id: 2,
-        name: "Route B",
+        name: "Johannesburg to Diepkloof via Riverlea",
         from: "Johannesburg CBD",
-        to: "Orlando",
+        to: "Diepkloof",
         fare: 18,
-        stops: ["Johannesburg CBD", "Newtown", "Dragon City", "Riverlea", "Orlando"],
+        stops: ["Johannesburg CBD", "Newtown", "Dragon City", "Riverlea", "Diepkloof"],
         coordinates: [
         [ -26.2027, 28.0407 ],
         [ -26.2040, 28.0340 ],
         [ -26.2100, 28.0200 ],
         [ -26.2119, 27.9732 ],
-        [ -26.2224, 27.9117 ]
+        [ -26.2419, 27.9503 ]
       ]
     },
     {
         id: 3,
-        name: "Route C",
-        from: "Sandton",
-        to: "Orlando",
+        name: "Orlando to Sandton via Rosebank",
+        from: "Orlando",
+        to: "Sandton",
         fare: 30,
-        stops: ["Sandton CBD", "Illovo", "Rosebank", "Diepkloof", "Orlando"],
+        stops: ["Orlando", "Noordgesig", "Illovo", "Rosebank", "Diepkloof", "Sandton CBD"],
         coordinates: [
-        [ -26.1076, 28.0567 ],
+        [ -26.2224, 27.9117 ],
         [ -26.1228, 28.0553 ],
         [ -26.1453, 28.0406 ],
         [ -26.2419, 27.9503 ],
-        [ -26.2224, 27.9117 ]
+        [ -26.1076, 28.0567 ]
       ]
     },
 ]
