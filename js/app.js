@@ -33,7 +33,8 @@ function displaySearchResults(results) {
             <div class="border rounded-lg p-4 mb-4">
                 <h3 class="font-bold text-xl">${route.name}</h3>
                 <p class="text-green-600 font-medium">Fare: R${route.fare}</p>
-                <p class="text-slate-600 mt-2">${route.stops.join(" -> ")}</p>
+                <p class="text-slate-600 mt-2 mb-3">${route.stops.join(" -> ")}</p>
+                <button class="bg-blue-600 text-white px-4 py-2 rounded" onclick="drawRoute(routes.find(r => r.id === ${route.id}))">View route</button>
             </div>
         `;
     });
